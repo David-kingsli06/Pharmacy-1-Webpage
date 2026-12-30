@@ -27,10 +27,10 @@ const FOCUSABLE = 'a[href], button:not([disabled]), input, [tabindex]:not([tabin
 
 function Brand({ dark = false }: { dark?: boolean }) {
   return (
-    <a href="#top" className="flex items-center gap-2.5" aria-label="Gomti Health, home">
+    <a href="#top" className="flex items-center gap-2.5" aria-label="Awadh Care, home">
       <LogoMark className="h-8 w-8 shrink-0" />
       <span className={`text-[19px] font-semibold tracking-[-0.01em] ${dark ? "text-white" : "text-ink"}`}>
-        Gomti Health
+        Awadh Care
       </span>
     </a>
   );

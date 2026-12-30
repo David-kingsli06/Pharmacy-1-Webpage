@@ -10,7 +10,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Gomti Health — Online Pharmacy in Lucknow",
+  title: "Awadh Care — Online Pharmacy in Lucknow",
   description:
     "Order medicines, upload a prescription and get doorstep delivery across Lucknow, Uttar Pradesh.",
 };

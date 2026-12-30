@@ -11,7 +11,7 @@ const FAQS = [
   },
   {
     q: "How do I upload my prescription?",
-    a: "Tap Upload Prescription, take a clear photo or choose a PDF from your phone, and submit it. A Gomti Health pharmacist checks it and calls you if anything needs confirming.",
+    a: "Tap Upload Prescription, take a clear photo or choose a PDF from your phone, and submit it. A Awadh Care pharmacist checks it and calls you if anything needs confirming.",
   },
   {
     q: "How fast is delivery in Lucknow?",

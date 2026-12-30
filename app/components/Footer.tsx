@@ -3,7 +3,7 @@ import { LogoMark } from "./Icons";
 const COLS = [
   { h: "Shop", l: ["Personal care", "Diabetic care", "Supplements", "Baby care", "Hair care"] },
   { h: "Help", l: ["Upload prescription", "Track order", "Returns", "FAQs"] },
-  { h: "Company", l: ["About Gomti Health", "Pharmacists", "Careers", "Contact"] },
+  { h: "Company", l: ["About Awadh Care", "Pharmacists", "Careers", "Contact"] },
 ];
 
 export function Footer() {
@@ -12,9 +12,9 @@ export function Footer() {
       <div className="mx-auto w-full max-w-[1400px] px-5 pb-8 pt-14 sm:px-8 lg:px-10 lg:pt-16">
         <div className="grid gap-10 lg:grid-cols-[1.4fr_2fr_1.2fr]">
           <div>
-            <a href="#top" className="flex items-center gap-2.5" aria-label="Gomti Health, back to top">
+            <a href="#top" className="flex items-center gap-2.5" aria-label="Awadh Care, back to top">
               <LogoMark className="h-9 w-9" />
-              <span className="text-[20px] font-semibold tracking-[-0.01em]">Gomti Health</span>
+              <span className="text-[20px] font-semibold tracking-[-0.01em]">Awadh Care</span>
             </a>
             <p className="mt-4 max-w-[300px] text-[14px] leading-relaxed text-white/70">
               Lucknow’s own online pharmacy. Licensed pharmacists, genuine medicines and doorstep delivery.
@@ -50,8 +50,8 @@ export function Footer() {
                 +91 98000 00000
               </a>
               <br />
-              <a href="mailto:care@gomtihealth.example" className="hover:text-white">
-                care@gomtihealth.example
+              <a href="mailto:care@awadhcare.example" className="hover:text-white">
+                care@awadhcare.example
               </a>
             </p>
           </address>
@@ -62,7 +62,7 @@ export function Footer() {
             Prescription medicines are dispensed only on a valid prescription. Drug Licence No. UP-XX-XXXX. This is a
             demo page: figures, reviews, address and licence number are placeholders.
           </p>
-          <p>© Gomti Health</p>
+          <p>© Awadh Care</p>
         </div>
       </div>
     </footer>
